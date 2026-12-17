@@ -1,0 +1,6 @@
+.live/
+__pycache__/
+*.pyc
+snapshots/
+transcripts/
+.env
